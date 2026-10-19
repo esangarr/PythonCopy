@@ -1,0 +1,182 @@
+{
+    "2026-10-15": {
+        "sueno": {
+            "valor_numerico": 6,
+            "descripcion": "Superficial"
+        },
+        "apetito": {
+            "valor_numerico": 5,
+            "descripcion": "Regular"
+        },
+        "animo": {
+            "valor_numerico": 7,
+            "descripcion": "Motivado"
+        },
+        "carga": {
+            "valor_numerico": 11,
+            "descripcion": "Valor fuera de rango"
+        }
+    },
+    "2026-10-16": {
+        "sueno": {
+            "valor_numerico": 9,
+            "descripcion": "Profundo"
+        },
+        "apetito": {
+            "valor_numerico": 6,
+            "descripcion": "Algo de Apetito"
+        },
+        "animo": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado motivado"
+        },
+        "carga": {
+            "valor_numerico": 8,
+            "descripcion": "Muy debíl"
+        }
+    },
+    "2026-10-19": {
+        "sueno": {
+            "valor_numerico": 8,
+            "descripcion": "Bueno"
+        },
+        "apetito": {
+            "valor_numerico": 9,
+            "descripcion": "Mucho apetito"
+        },
+        "animo": {
+            "valor_numerico": 8,
+            "descripcion": "Muy motivado"
+        },
+        "carga": {
+            "valor_numerico": 7,
+            "descripcion": "Ligera"
+        }
+    },
+    "2026-10-20": {
+        "sueno": {
+            "valor_numerico": 9,
+            "descripcion": "Profundo"
+        },
+        "apetito": {
+            "valor_numerico": 8,
+            "descripcion": "Demasiado apetito"
+        },
+        "animo": {
+            "valor_numerico": 10,
+            "descripcion": "Eufórico"
+        },
+        "carga": {
+            "valor_numerico": 7,
+            "descripcion": "Ligera"
+        }
+    },
+    "2026-10-21": {
+        "sueo": {
+            "valor_numerico": 8,
+            "descripcion": "Bueno"
+        },
+        "apetito": {
+            "valor_numerico": 7,
+            "descripcion": "Bastante Apetito"
+        },
+        "animo": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado motivado"
+        },
+        "carga": {
+            "valor_numerico": 5,
+            "descripcion": "Algo fuerte"
+        }
+    },
+    "2026-10-22": {
+        "sueno": {
+            "valor_numerico": 8,
+            "descripcion": "Bueno"
+        },
+        "apetito": {
+            "valor_numerico": 9,
+            "descripcion": "Mucho apetito"
+        },
+        "animo": {
+            "valor_numerico": 8,
+            "descripcion": "Muy motivado"
+        },
+        "carga": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado débil"
+        }
+    },
+    "2026-10-23": {
+        "sueno": {
+            "valor_numerico": 8,
+            "descripcion": "Bueno"
+        },
+        "apetito": {
+            "valor_numerico": 9,
+            "descripcion": "Mucho apetito"
+        },
+        "animo": {
+            "valor_numerico": 8,
+            "descripcion": "Muy motivado"
+        },
+        "carga": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado débil"
+        }
+    },
+    "2026-10-24": {
+        "sueno": {
+            "valor_numerico": 7,
+            "descripcion": "Regular"
+        },
+        "apetito": {
+            "valor_numerico": 8,
+            "descripcion": "Demasiado apetito"
+        },
+        "animo": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado motivado"
+        },
+        "carga": {
+            "valor_numerico": 1,
+            "descripcion": "Extrema"
+        }
+    },
+    "2026-10-25": {
+        "sueno": {
+            "valor_numerico": 8,
+            "descripcion": "Bueno"
+        },
+        "apetito": {
+            "valor_numerico": 7,
+            "descripcion": "Bastante Apetito"
+        },
+        "animo": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado motivado"
+        },
+        "carga": {
+            "valor_numerico": 8,
+            "descripcion": "Muy debíl"
+        }
+    },
+    "2026-10-26": {
+        "sueno": {
+            "valor_numerico": 7,
+            "descripcion": "Regular"
+        },
+        "apetito": {
+            "valor_numerico": 8,
+            "descripcion": "Demasiado apetito"
+        },
+        "animo": {
+            "valor_numerico": 9,
+            "descripcion": "Demasiado motivado"
+        },
+        "carga": {
+            "valor_numerico": 8,
+            "descripcion": "Muy debíl"
+        }
+    }
+}

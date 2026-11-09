@@ -27,6 +27,7 @@ def binaryConvertor(x):
 		bin[i] = div % 2
 		div = div // 2
 		i = i - 1
+		
 	if (x < 0):
 		convertNegative(bin)
 

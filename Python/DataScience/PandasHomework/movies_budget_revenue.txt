@@ -1,0 +1,31 @@
+Title Year Director Genre Rating BoxOffice_M
+
+Vertigo 1958 Hitchcock Thriller 8.3 7.8
+
+Wings_of_Desire 1987 Wenders Drama 8.0 2.5
+
+Fantastic_Mr_Fox 2009 Anderson Animation 7.9 46.5
+
+Rear_Window 1954 Hitchcock Mystery 8.5 36.7
+
+Paris_Texas 1984 Wenders Drama 8.1 1.8
+
+Grand_Budapest_Hotel 2014 Anderson Comedy 8.1 172.9
+
+Psycho 1960 Hitchcock Horror 8.5 32.0
+
+Alice_in_the_Cities 1974 Wenders Drama 7.9 0.5
+
+Moonrise_Kingdom 2012 Anderson Comedy 7.8 68.3
+
+North_by_Northwest 1959 Hitchcock Thriller 8.3 13.2
+
+The_Birds 1963 Hitchcock Horror 7.6 11.4
+
+Until_the_End_of_the_World 1991 Wenders SciFi 6.8 0.8
+
+Isle_of_Dogs 2018 Anderson Animation 7.8 64.2
+
+Rope 1948 Hitchcock Thriller 7.9 2.2
+
+Perfect_Days 2023 Wenders Drama 7.9 35.1
